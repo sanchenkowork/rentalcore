@@ -1,0 +1,82 @@
+.woocommerce input[type=text],
+.woocommerce input[type=email],
+.woocommerce input[type=tel],
+.woocommerce input[type=number],
+.woocommerce input[type=password],
+.woocommerce input[type=url],
+.woocommerce input[type=search],
+.woocommerce select,
+.woocommerce textarea {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+.woocommerce input[type=text]:focus,
+.woocommerce input[type=email]:focus,
+.woocommerce input[type=tel]:focus,
+.woocommerce input[type=number]:focus,
+.woocommerce input[type=password]:focus,
+.woocommerce input[type=url]:focus,
+.woocommerce input[type=search]:focus,
+.woocommerce select:focus,
+.woocommerce textarea:focus {
+  border-color: #3151b7 !important;
+  outline: none;
+}
+.woocommerce select {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+.woocommerce textarea {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+
+.woocommerce-cart input[type=number],
+.woocommerce-cart input[type=text] {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+
+.woocommerce-account input[type=text],
+.woocommerce-account input[type=email],
+.woocommerce-account input[type=password],
+.woocommerce-account select {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+
+.woocommerce-checkout input[type=text],
+.woocommerce-checkout input[type=email],
+.woocommerce-checkout input[type=tel],
+.woocommerce-checkout select {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+
+body.woocommerce-page .select2-container .select2-selection--single,
+body.woocommerce-page select {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+body.woocommerce-page .select2-container .select2-selection--single:focus,
+body.woocommerce-page select:focus {
+  border-color: #3151b7 !important;
+  outline: none;
+}
+
+body.woocommerce-js .select2-container .select2-selection--single,
+body.woocommerce-js select {
+  border-color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+body.woocommerce-js .select2-container .select2-selection--single:focus,
+body.woocommerce-js select:focus {
+  border-color: #3151b7 !important;
+  outline: none;
+}
+
+.woocommerce-page.woocommerce-checkout table.shop_table td,
+.woocommerce.woocommerce-checkout table.shop_table td {
+  padding: 3px;
+}
+/*# sourceMappingURL=woocommerce.css.map */

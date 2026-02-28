@@ -1,0 +1,100 @@
+@use 'variables' as *;
+
+// 1. Базовые стили (низкая специфичность)
+// Все инпуты в формах WooCommerce
+.woocommerce {
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="password"],
+    input[type="url"],
+    input[type="search"],
+    select,
+    textarea {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+        
+        &:focus {
+            border-color: $primary !important;
+            outline: none;
+        }
+    }
+    
+    // Специфично для селектов
+    select {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+    }
+    
+    // Для текстовых областей
+    textarea {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+    }
+}
+
+// 2. Стили для конкретных страниц (средняя специфичность)
+// Страница корзины
+.woocommerce-cart {
+    input[type="number"],
+    input[type="text"] {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+    }
+}
+
+// Страница аккаунта
+.woocommerce-account {
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+    }
+}
+
+// Страница чекаута
+.woocommerce-checkout {
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+    }
+}
+
+// 3. Высокая специфичность (body классы)
+body.woocommerce-page {
+    .select2-container .select2-selection--single,
+    select {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+        
+        &:focus {
+            border-color: $primary !important;
+            outline: none;
+        }
+    }
+}
+
+body.woocommerce-js {
+    .select2-container .select2-selection--single,
+    select {
+        border-color: $gray-300 !important;
+        border-radius: $radius !important;
+        
+        &:focus {
+            border-color: $primary !important;
+            outline: none;
+        }
+    }
+}
+
+// 4. Очень высокая специфичность (таблицы и сложные селекторы)
+.woocommerce-page.woocommerce-checkout table.shop_table td, 
+.woocommerce.woocommerce-checkout table.shop_table td {
+    padding: 3px;
+}

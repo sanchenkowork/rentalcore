@@ -1,0 +1,186 @@
+// Mobile First Responsive Design
+
+// Extra large desktops (1400px and above)
+@media (min-width: 1400px) {
+    // Archive styles
+    .rc-archive-header {
+        padding: 50px 0;
+    }
+
+    .rc-properties-grid {
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    }
+
+    // Single styles
+    .rc-property-title {
+        font-size: 2.5rem;
+    }
+
+    .rc-property-content {
+        gap: 50px;
+    }
+}
+
+// Large desktops (1200px - 1399px)
+@media (min-width: 1200px) and (max-width: 1399px) {
+    // Archive styles
+    .rc-properties-grid {
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    }
+
+    // Single styles
+    .rc-property-content {
+        gap: 40px;
+    }
+}
+
+// Large tablets and small desktops (992px - 1199px)
+@media (min-width: 992px) and (max-width: 1199px) {
+    // Archive styles
+    .rc-properties-grid {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }
+
+    // Single styles
+    .rc-property-content {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-property-gallery .rc-main-image img {
+        height: 350px;
+    }
+}
+
+// Tablets (768px - 991px)
+@media (min-width: 768px) and (max-width: 991px) {
+    // Archive styles
+    .rc-archive-content {
+        grid-template-columns: 250px 1fr;
+        gap: 20px;
+    }
+
+    .rc-properties-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+
+    // Single styles
+    .rc-property-gallery .rc-main-image img {
+        height: 350px;
+    }
+
+    .rc-booking-section,
+    .rc-contact-section {
+        padding: 25px;
+    }
+}
+
+// Small tablets and large phones (576px - 767px)
+@media (min-width: 576px) and (max-width: 767px) {
+    // Archive styles
+    .rc-archive-content {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-sidebar {
+        position: static;
+    }
+
+    .rc-properties-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-card-actions {
+        flex-direction: column;
+    }
+
+    .rc-card-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-archive-title {
+        font-size: 2rem;
+    }
+
+    // Single styles
+    .rc-property-content {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-property-header .rc-property-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .rc-property-title {
+        font-size: 1.8rem;
+    }
+
+    .rc-property-gallery .rc-main-image img {
+        height: 300px;
+    }
+}
+
+// Phones (0 - 575px)
+@media (max-width: 575px) {
+    // Archive styles
+    .rc-archive-header {
+        padding: 30px 0;
+        margin-bottom: 20px;
+    }
+
+    .rc-archive-title {
+        font-size: 1.75rem;
+    }
+
+    .rc-card-content {
+        padding: 15px;
+    }
+
+    .rc-properties-grid {
+        gap: 15px;
+    }
+
+    // Single styles
+    .rc-property-title {
+        font-size: 1.5rem;
+    }
+
+    .rc-booking-form .rc-form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .rc-booking-section,
+    .rc-contact-section {
+        padding: 20px;
+    }
+
+    .rc-property-gallery .rc-main-image img {
+        height: 250px;
+    }
+}
+
+// Small phones (0 - 479px)
+@media (max-width: 479px) {
+    // Archive styles
+    .rc-archive-title {
+        font-size: 1.5rem;
+    }
+
+    .rc-card-meta {
+        grid-template-columns: 1fr;
+    }
+
+    // Single styles
+    .rc-property-title {
+        font-size: 1.3rem;
+    }
+
+    .rc-property-header .rc-property-meta .rc-price {
+        font-size: 1.3rem;
+    }
+
+    .rc-booking-section,
+    .rc-contact-section {
+        padding: 15px;
+    }
+}

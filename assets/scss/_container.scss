@@ -1,0 +1,79 @@
+// Universal container class
+.rc-container {
+    width: 100%;
+    margin: 0 auto;
+
+    .rc-layout-content-wrap {
+        display: flex;
+        gap: 30px;
+        margin: 0 auto;
+        padding: 0 20px;
+        .rc-layout-content {
+            flex: 1;
+            min-width: 0; /* Предотвращает переполнение */
+        }
+        .rc-layout-sidebar {
+            width: 350px;
+            flex-shrink: 0;
+           &> section.rc-content-section {
+                position: sticky;
+                top: 50px; /* Отступ от верха */
+                transition: all 0.3s ease;
+            }
+        }
+    }
+    
+    // Mobile first (xs)
+    max-width: map-get($container-max-widths, xs);
+    // padding: 0 15px;
+    
+    // Small devices (sm)
+    @media (min-width: map-get($breakpoints, sm)) {
+        max-width: map-get($container-max-widths, sm);
+        // padding: 0 20px;
+    }
+    
+    // Medium devices (md)
+    @media (min-width: map-get($breakpoints, md)) {
+        max-width: map-get($container-max-widths, md);
+    }
+    
+    // Large devices (lg)
+    @media (min-width: map-get($breakpoints, lg)) {
+        max-width: map-get($container-max-widths, lg);
+    }
+    
+    // Extra large devices (xl)
+    @media (min-width: map-get($breakpoints, xl)) {
+        max-width: map-get($container-max-widths, xl);
+    }
+    
+    // Extra extra large devices (xxl)
+    @media (min-width: map-get($breakpoints, xxl)) {
+        max-width: map-get($container-max-widths, xxl);
+    }
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .rc-layout-content-wrap {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 15px;
+    }
+    
+    .rc-layout-sidebar {
+        width: 100%;
+        order: -1; /* Форма бронирования первой на мобильных */
+            &> section.rc-content-section {
+            position: static;
+        }
+    }
+}
+
+/* Для планшетов */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .rc-layout-sidebar {
+        width: 300px;
+    }
+}

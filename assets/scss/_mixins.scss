@@ -1,0 +1,43 @@
+@mixin flex-center { display: flex; align-items: center; justify-content: center; }
+@mixin grid-columns($columns) { display: grid; grid-template-columns: $columns; gap: 25px; }
+@mixin card-hover { box-shadow: $shadow-hover; }
+@mixin form-focus { outline: none; border-color: $primary; box-shadow: 0 0 0 3px rgba($primary, 0.1); }
+
+// Buttons
+.rc-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: $radius;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: $transition;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    
+    &:disabled {
+        background: $gray-400;
+        cursor: not-allowed;
+    }
+}
+
+.rc-btn-primary {
+    background: $primary;
+    color: $white;
+    
+    &:hover:not(:disabled) {
+        color: $white;
+        background: $primary-dark;
+    }
+}
+
+.rc-btn-secondary {
+    background: $gray-200;
+    color: $gray-600;
+    
+    &:hover:not(:disabled) {
+        color: $gray-600;
+        background: $gray-300;
+    }
+}

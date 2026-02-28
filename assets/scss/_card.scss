@@ -1,0 +1,127 @@
+// Property cards
+.rc-property-card {
+    background: $gray-100;
+    // border: 1px solid $gray-300;
+    border-radius: $radius;
+    overflow: hidden;
+    transition: $transition;
+
+    &:hover {
+        @include card-hover;
+    }
+
+    .rc-card-image {
+        position: relative;
+        height: 200px;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        &:hover img {
+            transform: scale(1.05);
+        }
+    }
+
+    .rc-card-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: rgba($white, 0.95);
+        padding: 8px 12px;
+        border-radius: $radius;
+        font-weight: 600;
+        box-shadow: $shadow;
+    }
+
+    .rc-no-image {
+        height: 100%;
+        background: $gray-100;
+        @include flex-center;
+        color: $gray-400;
+    }
+}
+
+.rc-card-content {
+    padding: 20px;
+
+    .rc-card-title {
+        color: $gray-900;
+        margin: 0 0 10px 0;
+        font-size: 1.3rem;
+
+        a {
+            color: $gray-800;
+            text-decoration: none;
+
+            &:hover {
+                color: $primary;
+            }
+        }
+    }
+
+    .rc-card-location {
+        color: $gray-700;
+        margin-bottom: 15px;
+        font-size: 0.9rem;
+    }
+
+    .rc-card-meta {
+        @include grid-columns(1fr 1fr);
+        margin-bottom: 15px;
+
+        .rc-meta-item {
+            @include flex-center;
+            gap: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: $gray-600;
+            border-color: $gray-600;
+            border: 1px solid;
+            border-radius: $radius;
+
+            .rc-meta-icon {
+                font-size: 1rem;
+            }
+        }
+    }
+
+    .rc-card-excerpt {
+        color: $gray-400;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .rc-card-price-details {
+        border-top: 1px solid $gray-100;
+        padding-top: 15px;
+        margin-bottom: 15px;
+
+        .rc-price-per-meter {
+            color: $gray-400;
+            font-size: 0.85rem;
+            text-align: center;
+        }
+    }
+
+    .rc-card-actions {
+        display: flex;
+        gap: 10px;
+    }
+}
+
+// Theme variations
+.rc-rental-card .rc-card-badge {
+    background: rgba($primary, 0.95);
+    color: $white;
+}
+
+.rc-sale-card .rc-card-badge {
+    background: rgba($accent, 0.95);
+    color: $white;
+}

@@ -1,0 +1,130 @@
+@media (max-width: 1200px) {
+  .rc-archive-page {
+    padding: 15px;
+  }
+  .rc-properties-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+  .rc-property-single {
+    padding: 15px;
+  }
+  .rc-property-content {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 992px) {
+  .rc-archive-content {
+    -ms-grid-columns: 250px 20px 1fr;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+  }
+  .rc-properties-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .rc-property-gallery .rc-main-image img {
+    height: 350px;
+  }
+  .rc-booking-section,
+  .rc-contact-section {
+    padding: 25px;
+  }
+}
+@media (max-width: 768px) {
+  .rc-archive-content {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .rc-sidebar {
+    position: static;
+  }
+  .rc-properties-grid {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .rc-card-actions {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .rc-card-meta {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .rc-archive-title {
+    font-size: 2rem;
+  }
+  .rc-property-content {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .rc-property-header .rc-property-meta {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 10px;
+  }
+  .rc-property-title {
+    font-size: 1.8rem;
+  }
+  .rc-property-gallery .rc-main-image img {
+    height: 300px;
+  }
+}
+@media (max-width: 576px) {
+  .rc-archive-page {
+    padding: 10px;
+  }
+  .rc-archive-header {
+    padding: 30px 0;
+    margin-bottom: 20px;
+  }
+  .rc-archive-title {
+    font-size: 1.75rem;
+  }
+  .rc-card-content {
+    padding: 15px;
+  }
+  .rc-properties-grid {
+    gap: 15px;
+  }
+  .rc-property-single {
+    padding: 10px;
+  }
+  .rc-property-title {
+    font-size: 1.5rem;
+  }
+  .rc-booking-form .rc-form-row {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .rc-booking-section,
+  .rc-contact-section {
+    padding: 20px;
+  }
+  .rc-property-gallery .rc-main-image img {
+    height: 250px;
+  }
+}
+@media (max-width: 480px) {
+  .rc-archive-title {
+    font-size: 1.5rem;
+  }
+  .rc-card-meta {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .rc-property-title {
+    font-size: 1.3rem;
+  }
+  .rc-property-header .rc-property-meta .rc-price {
+    font-size: 1.3rem;
+  }
+  .rc-booking-section,
+  .rc-contact-section {
+    padding: 15px;
+  }
+}
+/*# sourceMappingURL=responsive.css.map */

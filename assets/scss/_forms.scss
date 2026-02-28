@@ -1,0 +1,108 @@
+// Base form styles
+body.rental-core-plugin {
+    .rc-form {
+        .rc-form-group {
+            margin-bottom: 15px;
+        }
+        
+        .rc-form-label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            color: $gray-700;
+            font-size: 0.9rem;
+        }
+        
+        input.rc-form-input,
+        select.rc-form-select,
+        textarea.rc-form-textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid $gray-300;
+            border-radius: $radius;
+            font-size: 0.9rem;
+            transition: $transition;
+            background: $white;
+            
+            &:focus {
+                outline: none;
+                border-color: $primary;
+                box-shadow: 0 0 0 3px rgba($primary, 0.1);
+            }
+        }
+        
+        .rc-form-textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+    }
+
+    // Specific form types
+    .rc-booking-form,
+    .rc-contact-form,
+    .rc-search-form {
+        @extend .rc-form;
+        
+        .rc-form-row {
+            @include grid-columns(1fr 1fr);
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .rc-form-group {
+            margin-bottom: 5px;
+        }
+    }
+
+    // Search specific
+    .rc-search-form {
+        .rc-search-select {
+            @extend .rc-form-select;
+        }
+    }
+
+    // Form messages
+    .rc-form-messages {
+        margin-top: 15px;
+        
+        .rc-message {
+            padding: 10px 15px;
+            border-radius: $radius;
+            font-size: 0.9rem;
+            
+            &.rc-message-success {
+                background: rgba($success, 0.1);
+                color: darken($success, 20%);
+                border: 1px solid rgba($success, 0.3);
+            }
+            
+            &.rc-message-error {
+                background: rgba($accent, 0.1);
+                color: darken($accent, 20%);
+                border: 1px solid rgba($accent, 0.3);
+            }
+        }
+    }
+
+    // Booking summary
+    .rc-booking-summary {
+        margin: 20px 0;
+        padding: 15px;
+        background: $bg-blue-50;
+        border-radius: $radius;
+        border: 1px solid $primary-light;
+        
+        .rc-price-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: $gray-800;
+            
+            #rc-total-price {
+                color: $primary;
+                font-size: 1.1rem;
+            }
+        }
+    }
+}
